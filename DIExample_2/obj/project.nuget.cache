@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "p1ZTGC/mqLY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP\\Desktop\\My_Important_Files\\.Net\\Dependency_Injection\\DIExample_2\\DIExample_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.1\\microsoft.extensions.dependencyinjection.10.0.1.nupkg.sha512",
+    "C:\\Users\\HP\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
